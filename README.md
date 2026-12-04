@@ -1,4 +1,6 @@
-# Plearn Town
+# PAL Town
+
+**Play & Learn with Pals!** (PAL = Play And Learn)
 
 เกมโลกโรงเรียนออนไลน์สำหรับนักเรียน ป.5 — เรียนเพลิน เล่นกับเพื่อน
 
